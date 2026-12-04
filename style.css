@@ -198,21 +198,12 @@ address{ font-style: normal; }
   position: relative;
 }
 .announcement p{ margin: 0; }
-.announcement .announcement-link {
-    display: inline-block;
-    background: #F2C744;
-    color: var(--navy-deep);
-    font-weight: 700;
-    text-decoration: none;
-    padding: 5px 14px;
-    border-radius: 5px;
-    margin-left: 10px;
-    transition: background 0.2s ease, transform 0.2s ease;
-}
-
-.announcement .announcement-link:hover {
-    background: #ffffff;
-    transform: translateY(-1px);
+.announcement a{
+  color: #F2C744;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  margin-left: 6px;
 }
 .announcement-tag{
   background: var(--crimson);
